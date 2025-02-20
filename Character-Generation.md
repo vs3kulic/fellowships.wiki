@@ -10,7 +10,23 @@ A custom management command is created in [create_characters.py](vscode-file://v
 The [Character](vscode-file://vscode-app/Applications/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/code/electron-sandbox/workbench/workbench.html) model is registered in the Django admin interface via admin.py. The save_model method is overridden to ensure that random attributes are assigned when a new character is created through the admin panel.
 
 ## Fetching Character Quotes
-The fetch_character_id and fetch_quotes functions are defined in utils.py. These functions interact with an external API to fetch character IDs and quotes, which are then assigned to the characters.
+The Fellowships application includes functionality to fetch character quotes from an external API. This is achieved through the fetch_character_id and fetch_quotes functions defined in utils.py. These functions interact with the One Ring API to retrieve character IDs and their corresponding quotes, which are then assigned to the characters in the application.
+
+fetch_character_id Function:
+
+This function takes a character's name as input and maps it to the corresponding name used in the API.
+It sends a request to the One Ring API to fetch the character's ID.
+If the character is found, the function returns the character's ID. If not, it returns an error message.
+fetch_quotes Function:
+
+This function takes a character's ID as input and sends a request to the One Ring API to fetch quotes for that character.
+If the request is successful, it returns a list of quotes. If not, it returns an error message.
+Integration with Character Model:
+
+The [Character](vscode-file://vscode-app/Applications/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/code/electron-sandbox/workbench/workbench.html) model includes a method fetch_and_assign_quotes that uses these functions to fetch and assign quotes to the character.
+The method first calls fetch_character_id to get the character's ID.
+It then calls fetch_quotes to get the quotes and assigns a random quote to the character's quotes field.
+This integration ensures that each character in the Fellowships application has a unique set of quotes, enhancing the depth and realism of the characters.
 
 ## Execution of the Command
 The custom management command can be executed using the Django management command python [manage.py](http://_vscodecontentref_/4) create_characters. This command creates the characters with their respective attributes and saves them to the database, enhancing the gameplay experience with realistic and varied character profiles.
