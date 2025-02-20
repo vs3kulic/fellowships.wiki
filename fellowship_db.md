@@ -1,5 +1,3 @@
-## Fellowship Project Database
-
 The **Fellowship Project Database** is a MySQL database designed to manage and track battle outcomes for characters in a fantasy-themed application. Below is a detailed description of its configuration, structure, and usage.
 
 ---
