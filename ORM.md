@@ -44,4 +44,5 @@ The Django Object-Relational Mapping (ORM) allows us to interact with the databa
       print(character.name)
   ```
 
+### Summary
 The Django ORM simplifies database interactions and provides a high-level abstraction for managing character data in the Fellowships application. This allows developers to focus on the application logic without worrying about the underlying database operations.
