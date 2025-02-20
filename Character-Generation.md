@@ -22,7 +22,8 @@ If the character is found, the function returns the character's ID. If not, it r
 
 This function takes a character's ID as input and sends a request to the One Ring API to fetch quotes for that character.
 If the request is successful, it returns a list of quotes. If not, it returns an error message.
-Integration with Character Model:
+
+### Integration with Character Model:
 
 The [Character](vscode-file://vscode-app/Applications/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/code/electron-sandbox/workbench/workbench.html) model includes a method fetch_and_assign_quotes that uses these functions to fetch and assign quotes to the character.
 The method first calls fetch_character_id to get the character's ID.
