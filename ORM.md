@@ -1,6 +1,6 @@
 ### Django ORM in the Fellowships Application
 
-The Django Object-Relational Mapping (ORM) is a powerful feature that allows developers to interact with the database using Python code instead of writing raw SQL queries. In the Fellowships application, the Django ORM is used extensively to manage and manipulate character data.
+The Django Object-Relational Mapping (ORM) allows us to interact with the database using Python code instead of writing raw SQL queries. In the Fellowships application, the Django ORM is used extensively to manage and manipulate character data.
 
 #### Key Features of Django ORM in the Fellowships Application:
 
