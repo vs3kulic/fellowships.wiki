@@ -118,8 +118,3 @@ As of Thursday, February 20, 2025:
 - The database contains detailed information about various characters' attributes and abilities.
 
 This setup ensures structured and efficient management of both battle data and character properties for the Fellowship project.
-
-Quellen
-[1] image.jpg https://pplx-res.cloudinary.com/image/upload/v1740047360/user_uploads/jihAknxXGOByOqB/image.jpg
-[2] image.jpg https://pplx-res.cloudinary.com/image/upload/v1740059580/user_uploads/TLoLeZECKToQBbU/image.jpg
-[3] image.jpg https://pplx-res.cloudinary.com/image/upload/v1740050260/user_uploads/tLfbSvXDpAvWvNO/image.jpg
