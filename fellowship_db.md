@@ -81,6 +81,7 @@ The database is used to:
 As of Thursday, February 20, 2025, at 11:29 AM CET:
 - The database is actively recording battles.
 - Recent battles include victories by Legolas and Gimli against their respective opponents.
+- Properties for characters.
 
 This setup ensures structured and efficient management of battle data for the Fellowship project.
 
