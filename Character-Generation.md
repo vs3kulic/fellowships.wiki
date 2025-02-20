@@ -12,7 +12,7 @@ The [Character](vscode-file://vscode-app/Applications/Visual%20Studio%20Code.app
 ## Fetching Character Quotes
 The Fellowships application includes functionality to fetch character quotes from an external API. This is achieved through the fetch_character_id and fetch_quotes functions defined in utils.py. These functions interact with the One Ring API to retrieve character IDs and their corresponding quotes, which are then assigned to the characters in the application.
 
-fetch_character_id Function:
+### fetch_character_id Function:
 
 This function takes a character's name as input and maps it to the corresponding name used in the API.
 It sends a request to the One Ring API to fetch the character's ID.
