@@ -4,29 +4,7 @@ The **fellowship_db** is a MySQL database designed to manage and track battle ou
 
 ### **Database Configuration**
 
-The database is configured using Django's ORM (Object-Relational Mapping) and relies on the following settings:
-
-- **ENGINE**: `django.db.backends.mysql`  
-  Specifies the use of MySQL as the database backend.
-  
-- **NAME**: `fellowship_db`  
-  The name of the database.
-
-- **USER**: `vs3kulic`  
-  The username for connecting to the database.
-
-- **PASSWORD**: `mysql`  
-  The password for authentication.
-
-- **HOST**: `localhost`  
-  Indicates that the database server is hosted locally.
-
-- **PORT**: `3306`  
-  The default port for MySQL connections.
-
-- **OPTIONS**:  
-  Includes the initialization command `SET sql_mode='STRICT_TRANS_TABLES'`, which enforces strict SQL mode for better data integrity.
-
+The database is configured using Django's ORM (Object-Relational Mapping).
 ---
 
 ### **Database Schema**
